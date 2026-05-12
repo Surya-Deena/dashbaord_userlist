@@ -22,15 +22,15 @@ const TopProducts = () => {
                 <td className="py-3 text-sm text-gray-600">{product.id}</td>
                 <td className="py-3 text-sm text-gray-800 font-medium pr-4">{product.name}</td>
                 <td className="py-3 hidden sm:table-cell">
-                  <div className="w-24 lg:w-32 h-1.5 bg-gray-100 rounded-full overflow-hidden">
+                  <div className="w-24 lg:w-32 h-1.5 bg-gray-100 rounded overflow-hidden">
                     <div
-                      className={`h-full ${product.color} rounded-full transition-all duration-500`}
+                      className={`h-full ${product.color} rounded transition-all duration-500`}
                       style={{ width: `${product.popularity}%` }}
                     ></div>
                   </div>
                 </td>
                 <td className="py-3 text-right">
-                  <span className={`inline-flex items-center justify-center px-2 py-1 text-xs font-semibold rounded-full ${product.badgeColor}`}>
+                  <span className={`inline-flex items-center justify-center px-2 py-1 text-xs font-semibold rounded border ${product.badgeColor}`}>
                     {product.sales}%
                   </span>
                 </td>

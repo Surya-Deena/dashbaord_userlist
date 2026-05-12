@@ -51,7 +51,7 @@ const Sidebar = ({ isOpen, onToggle }) => {
 
         <div className="p-5 pt-6">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-gradient-to-br from-green-400 to-green-600 rounded-xl flex items-center justify-center shadow-md">
+            <div className="w-10 h-10 bg-[#5d60ef] rounded-xl flex items-center justify-center shadow-md">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" className="text-white">
                 <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
                 <path d="M2 17L12 22L22 17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -99,22 +99,39 @@ const Sidebar = ({ isOpen, onToggle }) => {
           </div>
         </nav>
 
-        <div className="p-4 m-3 mb-6 bg-gradient-to-br from-gray-800 to-gray-900 rounded-2xl text-white">
-          <div className="flex items-center gap-2 mb-2">
-            <div className="w-8 h-8 bg-gradient-to-br from-green-400 to-green-500 rounded-lg flex items-center justify-center">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" className="text-white">
-                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M2 17L12 22L22 17" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-                <path d="M2 12L12 17L22 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-              </svg>
-            </div>
-          </div>
-          <h3 className="font-semibold text-base mb-1">{sidebarProCard.title}</h3>
-          <p className="text-xs text-gray-300 mb-3">{sidebarProCard.description}</p>
-          <button className="w-full py-2 bg-white text-gray-800 rounded-lg font-semibold text-sm hover:bg-gray-100 transition-colors">
-            {sidebarProCard.buttonText}
-          </button>
-        </div>
+        <div className="p-5 m-3 mb-6 rounded-2xl text-white bg-gradient-to-br from-indigo-500 via-blue-500 to-indigo-600 relative overflow-hidden">
+
+  {/* soft background circles like in image */}
+  <div className="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full" />
+  <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-white/10 rounded-full" />
+
+  <div className="relative z-10 flex flex-col items-center text-center">
+
+    {/* icon */}
+    <div className="w-12 h-12 bg-white rounded-xl flex items-center justify-center mb-3 shadow-md">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" className="text-indigo-600">
+        <path d="M8 12h8M12 8v8" stroke="currentColor" strokeWidth="2" strokeLinecap="round"/>
+        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" strokeWidth="2"/>
+      </svg>
+    </div>
+
+    {/* title */}
+    <h3 className="font-semibold text-lg mb-1">
+      {sidebarProCard.title}
+    </h3>
+
+    {/* description */}
+    <p className="text-xs text-white/80 mb-4">
+      {sidebarProCard.description}
+    </p>
+
+    {/* button */}
+    <button className="w-full py-2 bg-white text-indigo-600 rounded-lg font-semibold text-sm hover:bg-gray-100 transition">
+      {sidebarProCard.buttonText}
+    </button>
+
+  </div>
+</div>
       </aside>
     </>
   );

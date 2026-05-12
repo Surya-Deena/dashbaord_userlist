@@ -5,7 +5,7 @@ import { salesMappingData } from '../content';
 const SalesMapping = () => {
   const options = {
     colorAxis: {
-      colors: ['#93C5FD', '#3B82F6', '#1E40AF'],
+      colors: ['#ff9418', '#f64e5f', '#884dff', '#00E097', '#20a2ff'],
     },
     backgroundColor: 'transparent',
     datalessRegionColor: '#E5E7EB',

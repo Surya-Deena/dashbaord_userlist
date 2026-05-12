@@ -8,8 +8,8 @@ const TargetVsReality = () => {
       <h2 className="text-lg font-semibold text-gray-800 mb-4">Target vs Reality</h2>
 
       <div className="h-36 sm:h-40">
-        <ResponsiveContainer width="100%" height="100%">
-          <BarChart data={targetVsRealityData} margin={{ top: 5, right: 5, left: -20, bottom: 5 }} barGap={1}>
+        <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
+          <BarChart data={targetVsRealityData} margin={{ top: 5, right: 0, left: -10, bottom: 5 }} barGap={1}>
             <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" vertical={false} />
             <XAxis
               dataKey="month"
@@ -31,7 +31,7 @@ const TargetVsReality = () => {
             />
             <Bar
               dataKey="reality"
-              fill="#22d3ee"
+              fill="#4bb58d"
               radius={[2, 2, 0, 0]}
               barSize={8}
               isAnimationActive={true}
@@ -41,7 +41,7 @@ const TargetVsReality = () => {
             />
             <Bar
               dataKey="target"
-              fill="#fbbf24"
+              fill="#ffcf00"
               radius={[2, 2, 0, 0]}
               barSize={8}
               isAnimationActive={true}
