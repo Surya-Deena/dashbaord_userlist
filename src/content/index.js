@@ -1,6 +1,6 @@
 export const sidebarMenuItems = [
   { id: 'dashboard', label: 'Dashboard', path: '/' },
-  { id: 'leaderboard', label: 'Leaderboard', path: '/leaderboard' },
+  { id: 'leaderboard', label: 'Leaderboard', path: '/users' },
   { id: 'order', label: 'Order', path: '/order' },
   { id: 'products', label: 'Products', path: '/products' },
   { id: 'sales-report', label: 'Sales Report', path: '/sales-report' },

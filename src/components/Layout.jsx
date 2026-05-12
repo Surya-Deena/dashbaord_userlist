@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Sidebar from './Sidebar';
 import Header from './Header';
 import DashboardHome from '../pages/DashboardHome';
+import UsersPage from '../pages/UsersPage';
 import NotFound from '../pages/NotFound';
 
 const Layout = () => {
@@ -22,6 +23,7 @@ const Layout = () => {
         <main className="flex-1 overflow-y-auto px-3 sm:px-4 lg:px-6 pb-6">
           <Routes>
             <Route path="/" element={<DashboardHome />} />
+            <Route path="/users" element={<UsersPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

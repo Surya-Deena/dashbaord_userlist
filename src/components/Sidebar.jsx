@@ -7,6 +7,7 @@ import {
   Package,
   TrendingUp,
   MessageSquare,
+  Users,
   Settings,
   LogOut,
   X
@@ -21,6 +22,7 @@ const Sidebar = ({ isOpen, onToggle }) => {
     products: Package,
     'sales-report': TrendingUp,
     messages: MessageSquare,
+    // users: Users,
     settings: Settings,
   };
 
